@@ -1,12 +1,9 @@
 /*------------------------------------*\
-    BOX-SIZING (INUITCSS)
+    BOX-SIZING
 \*------------------------------------*/
 
 /**
  * Set the global `box-sizing` state to `border-box`.
- *
- * css-tricks.com/inheriting-box-sizing-probably-slightly-better-best-practice
- * paulirish.com/2012/box-sizing-border-box-ftw
  */
 html {
     box-sizing: border-box;
@@ -18,4 +15,12 @@ html {
     &::after {
         box-sizing: inherit;
     }
+}
+
+/**
+ * Explicitly set `box-sizing` on children of details elements to `border-box`.
+ * Shadow DOM elements do  not match light DOM universal selectors.
+ */
+details > * {
+    box-sizing: border-box;
 }
