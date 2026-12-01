@@ -44,7 +44,6 @@ $details-icon-size: math.div((1em * 8px), settings.$root-font-size--medium);
 .ds_details__text {
     @include helpers.ds_last-child-no-margin;
     border-left: $details-border-width solid #b3b3b3;
-    box-sizing: border-box;
     display: none;
     @include helpers.ds_responsive-margin(2, top);
     @include helpers.ds_responsive-padding(1);

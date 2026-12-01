@@ -6,6 +6,9 @@ Changes are grouped under the labels: `Added`, `Changed`, `Deprecated`, `Fixed`,
 `Removed` and `Security`.
 
 ---
+## [4.4.1]
+### Fixed
+- Set `box-sizing: border-box` on children of details elements
 
 ## [4.4.0]
 ### Changed
