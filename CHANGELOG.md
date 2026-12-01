@@ -7,17 +7,38 @@ Changes are grouped under the labels: `Added`, `Changed`, `Deprecated`, `Fixed`,
 
 ---
 
-## Upcoming
+## [4.4.0]
 ### Changed
-- change 'Accordion' component to use HTML `details` element
-- change `.ds_input__wrapper` to `.ds_input-wrapper`. `.ds_input-wrapper` accommodates:
+- Accordion component changed to use HTML `details` element
+- `.ds_input__wrapper` renamed to `.ds_input-wrapper`. `.ds_input-wrapper` accommodates:
   - a currency symbol (`.ds_currency-wrapper` is now deprecated)
   - an icon button after a text input
   - unit/description text after a text input
+- Feature header component can incorporate breadcrumbs when set to 'full width'
 ### Deprecated
 - `.ds_currency-wrapper` and `.ds_input__wrapper` marked as deprecated - use `.ds_input-wrapper` instead
 ### Fixed
-- 'Back to top' component now has its link underlined
+- Back to top component has the link underline style restored
+- File upload component now correctly supports drag and drop file types defined in the `accepts` attribute
+- Alignment issues for small sized radios and checkbox lists now corrected:
+  - hint text and exclusive ‘or’ text on small checkboxes
+  - hint text on small radios
+- Tracking script amends:
+  - remove redundant attribute from site branding 'title'
+  - correct incorrectly assigned attribute on mobile nav toggle button
+### Security
+- Bump undici from 7.30.0 to 7.30.1
+- Bump vite from 8.1.5 to 8.3.5
+- Bump brace-expansion
+  - from 5.0.9 to 5.0.12
+  - from 1.1.18 to 1.1.21
+- Rename vite.js and vite.config.js to .mjs extension to silence Vite warning message
+- Bump vitest from 4.1.10 to 4.1.12
+- Bump glob from 14.0.4 to 14.0.6
+- Bump cross-spawn from 7.0.6 to 7.1.2
+- Add override for minimatch
+- Update sprite script to use compatible version of glob
+- Add `allowScripts` block to `package.json` for dependencies that run scripts at install time (required for npm v12)
 
 ## [4.3.0]
 ### Added
