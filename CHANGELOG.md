@@ -9,6 +9,8 @@ Changes are grouped under the labels: `Added`, `Changed`, `Deprecated`, `Fixed`,
 ## [4.4.1]
 ### Fixed
 - Set `box-sizing: border-box` on children of details elements
+### Security
+- Bump ws from 8.22.2 to 8.23.1
 
 ## [4.4.0]
 ### Changed
