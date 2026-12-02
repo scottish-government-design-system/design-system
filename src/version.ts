@@ -1,1 +1,1 @@
-export default 'v4.4.0';
+export default 'v4.4.1';
