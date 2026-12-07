@@ -56,7 +56,8 @@ $site-header__top-band-colour: settings.$ds_colour__brand;
         grid-area: search;
         margin: 0.5rem 0;
 
-        .ds_input__wrapper {
+        .ds_input__wrapper,
+        .ds_input-wrapper {
             margin: 0;
         }
     }
