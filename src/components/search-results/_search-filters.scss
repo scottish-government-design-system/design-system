@@ -64,7 +64,8 @@
 
     .ds_accordion-item__body .ds_question:last-child {
         .ds_datepicker,
-        .ds_input__wrapper {
+        .ds_input__wrapper,
+        .ds_input-wrapper {
             margin-bottom: 0;
         }
     }
