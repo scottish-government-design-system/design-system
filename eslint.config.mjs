@@ -15,7 +15,8 @@ export default defineConfig([
     ignores: [
       "coverage/**",
       "dist/**",
-      "test/**"
+      "test/**",
+      ".github/**"
     ]
   }
 ]);
