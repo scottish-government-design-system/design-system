@@ -88,10 +88,6 @@ $step-border-width: 0.0625rem; // clones accordion border width
         }
     }
 
-    &__item {
-        position: relative;
-    }
-
     &__item + &__item {
         margin-top: -1 * $step-border-width;
     }
@@ -158,7 +154,7 @@ $step-border-width: 0.0625rem; // clones accordion border width
             top: 0.75rem;
         }
 
-        .ds_accordion-item::before {
+        .ds_step-navigation__item::before {
             bottom: -1.125rem;
             top: 2.5rem;
         }
@@ -208,6 +204,67 @@ $step-border-width: 0.0625rem; // clones accordion border width
         }
 
         .ds_step-navigation__item:last-child::after {
+            left: #{math.div($step-count-size--medium, 2) - $step-count-margin--medium - 0.375rem};
+        }
+    }
+}
+
+
+
+
+/// legacy markup support, to be deprecated
+.ds_step-navigation {
+    li.ds_accordion-item {
+        position: relative;
+    }
+
+    /// [1] meets top of next step count circle
+    /// [2] meets bottom of next step count circle
+    /// [3] size adjustment to meet optical spacing for non-numeric 'count' values, from Figma
+    li.ds_accordion-item::before {
+        $step-line-bottom: -0.25rem; /// 1
+        $step-line-top: 2.25rem; /// 2
+
+        border-left: $step-line-width solid settings.$ds_colour__border--strong;
+        bottom: $step-line-bottom - 0.25rem; /// 3
+        content: '';
+        display: block;
+        left: #{math.div($step-count-size,2) - $step-count-margin};
+        position: absolute;
+        top: $step-line-top - 0.1875rem; /// 3
+    }
+
+    li.ds_accordion-item:last-child::before {
+        bottom: 0 !important;
+    }
+
+    /// [1] bottom line width is 6px either side of a 1px line, i.e. 13px or 0.8125rem
+    li.ds_accordion-item:last-child::after {
+        border-bottom: $step-line-width solid settings.$ds_colour__border--strong;
+        bottom: 0;
+        content: '';
+        display: block;
+        left: #{math.div($step-count-size, 2) - $step-count-margin - 0.375rem};
+        position: absolute;
+        width: 0.8125rem; /// 1
+    }
+}
+
+@include helpers.ds_media-query(medium) {
+    .ds_step-navigation {
+        /// [1] meets top of next step count circle
+        /// [2] meets bottom of next step count circle
+        /// [3] size adjustment to meet optical spacing for non-numeric 'count' values, from Figma
+        li.ds_accordion-item::before {
+            $step-line-bottom--medium: -0.75rem; /// 1
+            $step-line-top--medium: 3.25rem; /// 2
+
+            bottom: $step-line-bottom--medium - 0.25rem; /// 3
+            left: #{math.div($step-count-size--medium, 2) - $step-count-margin--medium};
+            top: $step-line-top--medium - 0.1875rem; /// 3
+        }
+
+        li.ds_accordion-item:last-child::after {
             left: #{math.div($step-count-size--medium, 2) - $step-count-margin--medium - 0.375rem};
         }
     }
