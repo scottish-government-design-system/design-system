@@ -6,6 +6,15 @@ Changes are grouped under the labels: `Added`, `Changed`, `Deprecated`, `Fixed`,
 `Removed` and `Security`.
 
 ---
+## [4.4.2]
+### Fixed
+- Add missing `ds_input-wrapper` selectors to Sass for search filters and site header
+- Add fallback support for old step navigation markup
+### Security
+- Replace SVG sprite build script to resolve security warnings
+- Replace the `copyicons` npm script to resolve security warnings
+- Update dependencies
+
 ## [4.4.1]
 ### Fixed
 - Set `box-sizing: border-box` on children of details elements
