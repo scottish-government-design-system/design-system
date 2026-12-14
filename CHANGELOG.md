@@ -6,6 +6,11 @@ Changes are grouped under the labels: `Added`, `Changed`, `Deprecated`, `Fixed`,
 `Removed` and `Security`.
 
 ---
+## [4.4.3]
+### Fixed
+- SVG sprite build script corrections to output
+
+---
 ## [4.4.2]
 ### Fixed
 - Add missing `ds_input-wrapper` selectors to Sass for search filters and site header
