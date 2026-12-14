@@ -25,6 +25,7 @@ for (const spritePath of spritePaths) {
       path: fullPath,
       plugins: [
         'preset-default',
+        'removeDimensions', // Strips hardcoded width/height while keeping viewBox
         {
           name: 'addAttributesToSVGElement',
           params: { attributes: [{ id }] },
@@ -39,7 +40,7 @@ for (const spritePath of spritePaths) {
 // Wrap stacked <svg> elements in a root <svg> with stack CSS rules
 const stackSprite = [
   '<?xml version="1.0" encoding="utf-8"?>',
-  '<svg xmlns="http://w3.org" xmlns:xlink="http://w3.org">',
+  '<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">',
   '<style>:root>svg{display:none}:root>svg:target{display:block}</style>',
   ...svgElements,
   '</svg>',
